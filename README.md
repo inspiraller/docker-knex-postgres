@@ -1,7 +1,6 @@
 # Overview
-This is a boilerplate example, combining technologies: Docker, bash, pnpm, knex to create a postgresql db.
-It uses a setup.sql to create the tables (instead of migrations, for easier readability). 
-There is an example_migrations/ folder to replace the setup.sql as desired (change the reference in compose.yaml to not use the setup.sql)
+This is a boilerplate example, combining technologies: Docker, bash, pnpm, knex to create a postgresql db. Using knex migrations and seed.
+You can view the generated sql with: pnpm sqldump
 
 # Pre-requisites
 - docker desktop
@@ -26,4 +25,8 @@ There is an example_migrations/ folder to replace the setup.sql as desired (chan
 # How to test?
 - cd into repo
 - pnpx test
+
+# How to view sql setup
+pnpm sqldump
+- look in dist/schema.sql
 
