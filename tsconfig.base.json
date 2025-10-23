@@ -1,0 +1,41 @@
+{
+	"files": [],
+	"compilerOptions": {
+		/* from original tsconfig */
+		"target": "ES2020",
+		"allowJs": true,
+		"isolatedModules": true,
+		"jsx": "react-jsx",
+		"useUnknownInCatchVariables": false,
+
+		/* new for vite */
+		"baseUrl": "./",
+		"lib": ["ES2020", "DOM", "DOM.Iterable"],
+		"module": "ESNext",
+		"skipLibCheck": true,
+		"resolveJsonModule": true,
+		"forceConsistentCasingInFileNames": true,
+
+		/* Bundler mode */
+		"moduleResolution": "bundler",
+
+		"allowSyntheticDefaultImports": true,
+		"esModuleInterop": true,
+		"verbatimModuleSyntax": false, // import type {someimport}
+		"moduleDetection": "force",
+
+		/* Linting */
+		"strict": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedSideEffectImports": true,
+
+		"paths": {
+			"@/*": ["./src/*"],
+			 "@db/*": ["./db/*"],
+			"@public/*": ["./public/*"],
+			"@tests/*": ["./__tests__/*"]
+		},
+	},
+}

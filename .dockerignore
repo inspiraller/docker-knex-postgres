@@ -1,0 +1,16 @@
+node_modules
+archive
+.env
+.env.example
+.prettierignore
+.prettierrc.json
+compose.yaml
+eslint.config.json
+setup.sh
+teardown.sh
+vitest.config.json
+
+dist
+
+READMES
+README.md

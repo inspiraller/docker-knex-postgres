@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "rootDir": ".",
+    "moduleResolution": "node",
+    "module": "ESNext",
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "target": "ESNext",
+    "outDir": "dist"
+  },
+  "include": ["src/types", "src/*", "src/**/*", "db/*", "db/**/*", "vite.config.ts"]
+}
