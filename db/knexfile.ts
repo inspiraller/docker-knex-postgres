@@ -22,12 +22,11 @@ const config: { [key: string]: Knex.Config } = {
       password: POSTGRES_PASSWORD,
       database: POSTGRES_DATABASE,
     },
-    // archive. use setup.sql - more readable! (sql injection on setup not a risk)
-    // migrations: {
-    //   directory: './migrations',
-    // },
+    migrations: {
+      directory: './dist/db/migrations',
+    },
     seeds: {
-      directory: './db/seeds',
+      directory: './dist/db/seeds',
     },
   },
 };

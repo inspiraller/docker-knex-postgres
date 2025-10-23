@@ -33,4 +33,4 @@
   # Chainguard non-dev images run as non-root by default
   # No need to specify USER
   
-  CMD ["dist/db/seeds/001_seedAdminUser.js"]
+  CMD ["dist/db/main.js"]

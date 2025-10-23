@@ -5,7 +5,8 @@
   "main": "dist/db/main.js",
   "scripts": {
     "build": "tsc --project tsconfig.node.json && tsc-alias --project tsconfig.node.json && node ./fix-imports.js",
-    "test": "cross-env POSTGRES_HOST=localhost vitest"
+    "test": "cross-env POSTGRES_HOST=localhost vitest",
+    "sqldump": "node sql.dump.js"
   },
   "type": "module",
   "keywords": [],
