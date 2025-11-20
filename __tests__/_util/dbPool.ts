@@ -25,12 +25,13 @@ if (
 }
 
 const pool = new Pool({
-  host: POSTGRES_HOST,
+  host: 'localhost', // POSTGRES_HOST,
   port: Number(POSTGRES_PORT),
   user: POSTGRES_USER,
   password: POSTGRES_PASSWORD,
   database: POSTGRES_DATABASE,
-  ssl: POSTGRES_HOST !== 'localhost' ? { rejectUnauthorized: false } : false,
+  // ssl: POSTGRES_HOST !== 'localhost' ? { rejectUnauthorized: false } : false,
 });
 
+console.log('✅ Pool opened via import.');
 export const db = pool;
