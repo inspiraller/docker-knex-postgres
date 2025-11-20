@@ -5,9 +5,9 @@ import dotenvExpand from 'dotenv-expand';
 const myEnv = dotenv.config({ path: '.env' });
 dotenvExpand.expand(myEnv);
 
-const { POSTGRES_HOST, POSTGRES_PORT, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DATABASE} = process.env
+const { POSTGRES_HOST, POSTGRES_PORT, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DB} = process.env
 
-if (!POSTGRES_HOST || !POSTGRES_PORT || !POSTGRES_USER || !POSTGRES_PASSWORD || !POSTGRES_DATABASE) {
+if (!POSTGRES_HOST || !POSTGRES_PORT || !POSTGRES_USER || !POSTGRES_PASSWORD || !POSTGRES_DB) {
   console.log('missing env var');
   throw new Error('missing env var')
 }
@@ -20,7 +20,7 @@ const config: { [key: string]: Knex.Config } = {
       port: Number(POSTGRES_PORT),
       user: POSTGRES_USER,
       password: POSTGRES_PASSWORD,
-      database: POSTGRES_DATABASE,
+      database: POSTGRES_DB,
     },
     migrations: {
       directory: './dist/db/migrations',

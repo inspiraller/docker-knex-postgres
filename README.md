@@ -15,8 +15,10 @@ You can view the generated sql with: pnpm sqldump
 2.  Create .env
 - copy .env.example to .env
 (Replace your .env as desired)
+  - sh creat_password.sh POSTGRES_PASSWORD
+  - uncomment line: POSTGRES_CONNECTION_STRING="postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD_ENCODED}@localhost:${POSTGRES_PORT}/${POSTGRES_DB}?sslmode=disable"
 
-3. sh setup.sh
+1. sh setup.sh
 
 # How to teardown
 - sh teardown.sh
@@ -30,3 +32,4 @@ You can view the generated sql with: pnpm sqldump
 pnpm sqldump
 - look in dist/schema.sql
 
+# How to extract typescript interface from knex

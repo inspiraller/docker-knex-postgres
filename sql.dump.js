@@ -11,7 +11,7 @@ execSync(
   `docker run --rm --network bridge \
   -e PGPASSWORD="${process.env.POSTGRES_PASSWORD}" \
   postgres:16-alpine \
-  pg_dump -h host.docker.internal -U "${process.env.POSTGRES_USER}" -d "${process.env.POSTGRES_DATABASE}" --schema-only > dist/schema.sql`,
+  pg_dump -h host.docker.internal -U "${process.env.POSTGRES_USER}" -d "${process.env.POSTGRES_DB}" --schema-only > dist/schema.sql`,
   { stdio: 'inherit', shell: true }
 );
 
